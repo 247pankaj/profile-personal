@@ -11698,6 +11698,7 @@ a {
 .profile-photo {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 1/1;
   border-radius: 1.15rem;
   -o-object-fit: contain;
