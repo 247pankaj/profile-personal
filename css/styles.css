@@ -11686,7 +11686,7 @@ a {
 
 .profile-frame {
   position: relative;
-  width: min(100%, 28rem);
+  width: min(100%, 22rem);
   margin-left: auto;
   padding: 0.8rem;
   border: 1px solid rgba(52, 94, 234, 0.14);
@@ -11700,10 +11700,10 @@ a {
   width: 100%;
   aspect-ratio: 1/1;
   border-radius: 1.15rem;
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center 27%;
-     object-position: center 27%;
+  -o-object-fit: contain;
+     object-fit: contain;
+  -o-object-position: center;
+     object-position: center;
 }
 
 .profile-caption {
@@ -12234,7 +12234,7 @@ a {
     padding-bottom: 3.8rem !important;
   }
   .profile-frame {
-    width: min(83vw, 23rem);
+    width: min(70vw, 18rem);
     margin: 0 auto;
   }
   .experience-row, .resume-entry {
