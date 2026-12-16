@@ -1,49 +1,18 @@
-// Variables
-
-// Override Bootstrap Colors
-$blue: #1e30f3;
-$pink: #e21e80;
-
-// Redefine Bootstrap State Colors
+// Portfolio palette: warm paper, ink, and a restrained cobalt accent.
+$blue: #345eea;
+$pink: #7d68df;
 $primary: $blue;
-$secondary: $pink;
-
-// Bootstrap Variable Functions
+$secondary: #68728a;
+$success: #25866f;
+$info: #eaf0ff;
+$warning: #d78c37;
+$danger: #bd4d55;
+$light: #f7f8fb;
+$dark: #17213a;
+$body-color: #25304a;
+$body-bg: #ffffff;
+$font-family-sans-serif: 'Plus Jakarta Sans', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$font-weight-light: 400;
+$border-radius: 0.75rem;
+$border-radius-xl: 1.25rem;
 $enable-negative-margins: true;
-// Variables
-
-// Refined Brand Colors
-$blue: #1e30f3;   // Professional deep blue
-$pink: #e21e80;   // Accent magenta
-$green: #2fb380;  // Success (modern green)
-$teal: #1abc9c;   // Info (calming teal)
-$orange: #f39c12; // Warning (vivid orange)
-$red: #e74c3c;    // Danger (clear red)
-$gray: #6c757d;   // Neutral gray
-
-// Redefine Bootstrap State Colors
-$primary:   $blue;
-$secondary: $pink;
-$success:   $green;
-$info:      $teal;
-$warning:   $orange;
-$danger:    $red;
-$light:     #f8f9fa;
-$dark:      #212529;
-
-// Bootstrap Variable Functions
-$enable-negative-margins: true;
-
-// Override Bootstrap Typography Variables
-$font-family-sans-serif: 'Plus Jakarta Sans', sans-serif;
-$font-weight-light: 200;
-
-// Custom Border Variables
-$border-radius-xl: 1rem;
-
-// Override Bootstrap Typography Variables
-$font-family-sans-serif: 'Plus Jakarta Sans';
-$font-weight-light: 200;
-
-// Custom Border Variables
-$border-radius-xl: 1rem;

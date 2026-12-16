@@ -1,21 +1,17 @@
-// Navbar
-nav.navbar.navbar-expand-lg.navbar-light.bg-white.shadow-sm.py-3
-  .container.px-5
-    a.navbar-brand.fw-bold.text-primary(href='index.html', aria-label='Pankaj Yadav home') Pankaj Yadav
-    button.navbar-toggler(
-      type='button',
-      data-bs-toggle='collapse',
-      data-bs-target='#navbarNav',
-      aria-controls='navbarNav',
-      aria-expanded='false',
-      aria-label='Toggle navigation'
-    )
+nav.navbar.navbar-expand-lg.site-nav(aria-label='Main navigation')
+  .container.px-4.px-lg-5
+    a.navbar-brand(href='index.html', aria-label='Pankaj Yadav home')
+      span.brand-mark PY
+      span Pankaj Yadav
+    button.navbar-toggler(type='button', data-bs-toggle='collapse', data-bs-target='#navbarNav', aria-controls='navbarNav', aria-expanded='false', aria-label='Toggle navigation')
       span.navbar-toggler-icon
     #navbarNav.collapse.navbar-collapse
-      ul.navbar-nav.ms-auto.mb-2.mb-lg-0
+      ul.navbar-nav.ms-auto.align-items-lg-center.gap-lg-1
         li.nav-item
-          a.nav-link.fw-semibold(href='resume.html', class={ active: currentPage === 'resume' }, aria-current=currentPage === 'resume' ? 'page' : null) Resume
+          a.nav-link(href='index.html', class={ active: currentPage === 'home' }, aria-current=currentPage === 'home' ? 'page' : null) Home
         li.nav-item
-          a.nav-link.fw-semibold(href='projects.html', class={ active: currentPage === 'projects' }, aria-current=currentPage === 'projects' ? 'page' : null) Projects
+          a.nav-link(href='projects.html', class={ active: currentPage === 'projects' }, aria-current=currentPage === 'projects' ? 'page' : null) Projects
         li.nav-item
-          a.nav-link.fw-semibold(href='contact.html', class={ active: currentPage === 'contact' }, aria-current=currentPage === 'contact' ? 'page' : null) Contact
+          a.nav-link(href='resume.html', class={ active: currentPage === 'resume' }, aria-current=currentPage === 'resume' ? 'page' : null) Experience
+        li.nav-item.ms-lg-2
+          a.nav-contact(href='contact.html') Contact

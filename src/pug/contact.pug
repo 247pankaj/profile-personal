@@ -2,79 +2,91 @@ doctype html
 html(lang='en')
   head
     meta(charset='utf-8')
-    meta(name='viewport', content='width=device-width, initial-scale=1, shrink-to-fit=no')
-    meta(name='description', content='Contact me for freelance or collaboration opportunities')
+    meta(name='viewport', content='width=device-width, initial-scale=1')
+    meta(name='description', content='Contact Pankaj Yadav about software engineering, generative AI, and full-stack development opportunities.')
     meta(name='author', content='Pankaj Yadav')
-    title Contact - Pankaj Yadav Portfolio
+    title Contact | Pankaj Yadav
     link(rel='icon', type='image/x-icon', href='assets/favicon.ico')
     include includes/css.pug
 
-  body.d-flex.flex-column.h-100
-    main.flex-shrink-0
+  body.d-flex.flex-column.min-vh-100
+    - var currentPage = 'contact'
+    include includes/navbar.pug
 
-      // Navigation
-      - var currentPage = 'contact'
-      include includes/navbar.pug
+    main.flex-grow-1
+      header.page-hero
+        .container.px-4.px-lg-5
+          p.eyebrow Contact
+          h1 Let's talk about useful software
+          p.lead.mb-0 For engineering roles, collaboration, or a thoughtful conversation about AI and software delivery.
 
-      // Page content
       section.py-5
-        .container.px-5
-          .bg-light.rounded-4.py-5.px-4.px-md-5
-            .text-center.mb-5
-              .feature.bg-primary.bg-gradient-primary-to-secondary.text-white.rounded-3.mb-3
-                i.bi.bi-envelope
-              h1.fw-bolder Get in touch
-              p.lead.fw-normal.text-muted.mb-0 Let's work together!
-            
-            .row.gx-5.justify-content-center
-              .col-lg-8.col-xl-6
+        .container.px-4.px-lg-5
+          .row.g-5
+            .col-lg-5
+              .contact-copy
+                h2 The simplest way to reach me
+                p.text-secondary I’m based in the Netherlands and open to connecting with teams building reliable products and practical AI applications.
+                a.email-card(href='mailto:247pankaj@gmail.com')
+                  span.email-icon
+                    i.bi.bi-envelope(aria-hidden='true')
+                  span
+                    small Email
+                    strong 247pankaj@gmail.com
+                a.email-card(href='https://www.linkedin.com/in/pankaj247/', target='_blank', rel='noopener noreferrer')
+                  span.email-icon
+                    i.bi.bi-linkedin(aria-hidden='true')
+                  span
+                    small LinkedIn
+                    strong Connect with me
+                a.email-card(href='https://github.com/247pankaj', target='_blank', rel='noopener noreferrer')
+                  span.email-icon
+                    i.bi.bi-github(aria-hidden='true')
+                  span
+                    small GitHub
+                    strong View my code
 
+            .col-lg-7
+              .contact-form-card
+                h2 Send a message
+                p.text-secondary.mb-4 I usually reply by email. A phone number is optional.
                 if formspreeId
                   form#contactForm(method='POST', action='https://formspree.io/f/' + formspreeId)
-                  
-                    // Name input
+                    input(type='hidden', name='_subject', value='Portfolio enquiry')
                     .form-floating.mb-3
-                      input#name.form-control(type='text', name='name', placeholder='Enter your name...', required, autocomplete='name')
-                      label(for='name') Full name
-                      .invalid-feedback A name is required.
-
-                    // Email address input
+                      input#name.form-control(type='text', name='name', placeholder='Your name', required, autocomplete='name')
+                      label(for='name') Your name
+                      .invalid-feedback Please enter your name.
                     .form-floating.mb-3
-                      input#email.form-control(type='email', name='email', placeholder='name@example.com', required, autocomplete='email')
+                      input#email.form-control(type='email', name='email', placeholder='Email address', required, autocomplete='email')
                       label(for='email') Email address
-                      .invalid-feedback An email is required and must be valid.
-
-                    // Phone number input
+                      .invalid-feedback Enter a valid email address.
                     .form-floating.mb-3
-                      input#phone.form-control(type='tel', name='phone', placeholder='(123) 456-7890', autocomplete='tel')
+                      input#phone.form-control(type='tel', name='phone', placeholder='Phone number', autocomplete='tel')
                       label(for='phone') Phone number (optional)
-
-                    // Message input
                     .form-floating.mb-3
-                      textarea#message.form-control(name='message', placeholder='Enter your message here...', style='height: 10rem;', required)
-                      label(for='message') Message
-                      .invalid-feedback A message is required.
-
-                    // Submit Button
+                      textarea#message.form-control(name='message', placeholder='Your message', style='height: 10rem;', required)
+                      label(for='message') Your message
+                      .invalid-feedback Please add a message.
                     .d-grid
-                      button#submitButton.btn.btn-primary.btn-lg(type='submit') Send message
+                      button.btn.btn-primary.btn-lg(type='submit') Send message
                 else
                   .alert.alert-info(role='status')
-                    | The contact form is being set up. Please connect a Formspree form by setting the FORMSPREE_ID environment variable before building.
+                    | A contact form is not connected in this version. Please email me directly at
+                    |  
+                    a(href='mailto:247pankaj@gmail.com') 247pankaj@gmail.com
+                    | .
 
-    // Footer
     include includes/footer.pug
-
     include includes/scripts.pug
-
-    // Client-side validation
     script.
       const contactForm = document.getElementById('contactForm');
-      if (contactForm) contactForm.addEventListener('submit', function (e) {
-        const form = e.target;
-        if (!form.checkValidity()) {
-          e.preventDefault();
-          e.stopPropagation();
-          form.classList.add('was-validated');
-        }
-      });
+      if (contactForm) {
+        contactForm.addEventListener('submit', function (event) {
+          if (!contactForm.checkValidity()) {
+            event.preventDefault();
+            event.stopPropagation();
+            contactForm.classList.add('was-validated');
+          }
+        });
+      }

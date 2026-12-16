@@ -2,76 +2,152 @@ doctype html
 html(lang='en')
   head
     meta(charset='utf-8')
-    meta(name='viewport', content='width=device-width, initial-scale=1, shrink-to-fit=no')
-    meta(name='description', content='Pankaj Yadav - Full-Stack Developer specializing in .NET, Angular, Azure, Microservices, and AI Solutions.')
+    meta(name='viewport', content='width=device-width, initial-scale=1')
+    meta(name='description', content='Pankaj Yadav is an AI and full-stack software engineer in the Netherlands, building reliable enterprise software and practical generative AI applications.')
     meta(name='author', content='Pankaj Yadav')
-    title Pankaj Yadav - Full-Stack Developer | AI & Cloud Solutions
-
-    // Favicon
+    meta(name='theme-color', content='#f7f8fb')
+    title Pankaj Yadav | AI & Full-Stack Software Engineer
     link(rel='icon', type='image/x-icon', href='assets/favicon.ico')
-
     include includes/css.pug
 
-  body.d-flex.flex-column.h-100
+  body.d-flex.flex-column.min-vh-100
+    - var currentPage = 'home'
+    include includes/navbar.pug
+
     main.flex-shrink-0
+      header.hero-section
+        .container.px-4.px-lg-5
+          .row.align-items-center.g-5.py-5.py-lg-6
+            .col-lg-7.order-2.order-lg-1
+              p.eyebrow.mb-3 Netherlands · Software engineering · Applied AI
+              h1.hero-title.mb-4 Pankaj Yadav
+              p.hero-role AI Engineer · Full-Stack Software Engineer
+              p.hero-copy.mb-4 I build dependable software across the stack, from cloud-backed enterprise systems to practical AI applications. My work brings together 12+ years in software engineering and recent hands-on experience with LLMs, RAG, and vector search.
+              .d-flex.flex-wrap.gap-3.mb-4
+                a.btn.btn-primary.btn-lg(href='projects.html') Explore selected work
+                a.btn.btn-outline-dark.btn-lg(href='assets/Pankaj_Yadav_CV.pdf', target='_blank', rel='noopener noreferrer') Download CV
+              .hero-links.d-flex.flex-wrap.gap-3
+                a(href='https://www.linkedin.com/in/pankaj247/', target='_blank', rel='noopener noreferrer') LinkedIn
+                a(href='https://github.com/247pankaj', target='_blank', rel='noopener noreferrer') GitHub
+                a(href='mailto:247pankaj@gmail.com') Email
+            .col-lg-5.order-1.order-lg-2
+              figure.profile-frame.mb-0
+                img.profile-photo(src='assets/pankaj-yadav.jpg', alt='Portrait of Pankaj Yadav', width='1100', height='1100', fetchpriority='high')
+                figcaption.profile-caption
+                  span.status-dot(aria-hidden='true')
+                  | Based in the Netherlands
 
-      // ===== NAVIGATION =====
-      - var currentPage = 'home'
-      include includes/navbar.pug
+      section.section-block.py-5
+        .container.px-4.px-lg-5
+          .section-heading
+            p.eyebrow What I bring
+            h2 Engineering range. Practical delivery.
+            p.text-secondary I combine established software engineering with focused AI development, keeping reliability, clear interfaces, and real workflows at the centre.
+          .row.g-4.mt-2
+            .col-md-4
+              article.capability-card.h-100
+                span.capability-number 01
+                h3 Enterprise software
+                p Backend services, REST APIs, SQL Server, and microservices shaped around business and operational needs.
+                .skill-line C# · .NET · SQL Server
+            .col-md-4
+              article.capability-card.h-100
+                span.capability-number 02
+                h3 Cloud and connected systems
+                p Event-driven services, secure integrations, real-time workflows, and delivery pipelines for distributed applications.
+                .skill-line Azure · RabbitMQ · Docker
+            .col-md-4
+              article.capability-card.h-100
+                span.capability-number 03
+                h3 Generative AI
+                p Document processing and retrieval experiences that connect model capabilities to useful, source-aware workflows.
+                .skill-line Python · FastAPI · RAG
 
-      // ===== HEADER =====
-      header.py-5
-        .container.px-5.pb-5
-          .row.gx-5.align-items-center
-            .col-xxl-6
-              .text-center.text-xxl-start
-                h1.display-3.fw-bolder.mb-4
-                  span.text-gradient.d-inline Pankaj Yadav 
-                  small.text-muted.ms-2
-                p.fs-4.fw-light.text-muted.mb-4 
-                  strong Full-Stack Developer with 10+ years of experience in .NET, Angular, Azure, Microservices, and AI-powered software solutions.
-                .d-grid.gap-3.d-sm-flex.justify-content-sm-center.justify-content-xxl-start
-                  a.btn.btn-primary.btn-lg.px-5.py-3.me-sm-3.fs-6.fw-bolder(href='resume.html') View Resume
-                  a.btn.btn-outline-dark.btn-lg.px-5.py-3.fs-6.fw-bolder(href='projects.html') Explore Projects
-            .col-xxl-6
-              .d-flex.justify-content-center.mt-5.mt-xxl-0
-                .profile.bg-gradient-primary-to-secondary
-                  img.profile-img(src='assets/profile.jpg', alt='Pankaj Yadav - Full-Stack Developer')
-                  .dots-1
-                    include includes/svg-dots.pug
-                  .dots-2
-                    include includes/svg-dots.pug
-                  .dots-3
-                    include includes/svg-dots.pug
-                  .dots-4
-                    include includes/svg-dots.pug
+      section.section-block.section-tint.py-5
+        .container.px-4.px-lg-5
+          .d-flex.flex-column.flex-md-row.justify-content-between.align-items-md-end.gap-3.section-heading
+            div
+              p.eyebrow Selected work
+              h2 Software for real workflows
+              p.text-secondary.mb-0 A selection of AI and product engineering work described in my CV and LinkedIn profile.
+            a.text-link(href='projects.html') See all projects
+              i.bi.bi-arrow-right(aria-hidden='true')
+          .row.g-4.mt-2
+            .col-lg-6
+              article.project-card.h-100
+                .project-icon.icon-blue
+                  i.bi.bi-file-earmark-check(aria-hidden='true')
+                p.project-kicker AI · Document workflows
+                h3 SupplyChain AI
+                p A document-processing application for invoice-to-purchase-order reconciliation, combining structured extraction with retrieval-assisted questions.
+                ul.project-points
+                  li PDF and Excel ingestion with structured invoice extraction
+                  li Deterministic reconciliation paired with source-backed RAG answers
+                  li FastAPI, PostgreSQL, pgvector, and Gemini
+            .col-lg-6
+              article.project-card.h-100
+                .project-icon.icon-violet
+                  i.bi.bi-search(aria-hidden='true')
+                p.project-kicker AI · Knowledge retrieval
+                h3 EstateRAG Assistant
+                p A modular real-estate document assistant for retrieval, summaries, questions, and document comparisons.
+                ul.project-points
+                  li FastAPI services for PDF extraction and document workflows
+                  li LLM-powered analysis with LangChain, Groq, and Gemini
+                  li Separate analysis and comparison modules, with unit tests
 
-      // ===== ABOUT SECTION =====
-      section.bg-light.py-5
-        .container.px-5
-          .row.gx-5.justify-content-center
-            .col-xxl-9
-              .text-center.my-5
-                h2.display-5.fw-bolder
-                  span.text-gradient.d-inline About Me
-                p.lead.fw-light.mb-4 
-                  | I am Pankaj, a Full-Stack Developer passionate about creating 
-                  | scalable, AI-driven applications that deliver measurable business impact. 
-                p.lead.fw-light.mb-4 
-                  | With over a decade of experience in building enterprise-grade systems using 
-                  | .NET Core, Angular, and Microsoft Azure, I thrive on tackling complex technical challenges, 
-                  | from microservices architecture to real-time event-driven platforms. 
-                  | My expertise includes AI integrations, data-driven solutions, and end-to-end cloud deployments.
-                // Social Links
-                .d-flex.justify-content-center.fs-2.gap-4
-                  a.text-gradient(href="https://x.com/247pankaj", target="_blank", rel="noopener noreferrer", aria-label='Pankaj on X') 
-                    i.bi.bi-twitter
-                  a.text-gradient(href="https://www.linkedin.com/in/pankaj247/", target="_blank", rel="noopener noreferrer", aria-label='Pankaj on LinkedIn') 
-                    i.bi.bi-linkedin
-                  a.text-gradient(href="https://github.com/247pankaj", target="_blank", rel="noopener noreferrer", aria-label='Pankaj on GitHub') 
-                    i.bi.bi-github
+      section.section-block.py-5
+        .container.px-4.px-lg-5
+          .section-heading
+            p.eyebrow Career
+            h2 A foundation in full-stack delivery
+            p.text-secondary Experience across logistics, retail technology, healthcare, data products, and mobile applications.
+          .experience-list.mt-4
+            article.experience-row
+              time(datetime='2025-11') Nov 2025 – Oct 2026
+              div
+                h3 Developer
+                  span · Hillebrand Gori, a DHL company
+                p SQL Server enhancements for logistics and freight workflows, including trade-compliance validations, finance processing, reporting, and production support.
+            article.experience-row
+              time(datetime='2025-01') Jan 2025 – Aug 2025
+              div
+                h3 Full Stack Developer
+                  span · Checkpoint Systems
+                p .NET services and Angular workflows, with RabbitMQ, SignalR, PostgreSQL, Docker, and Azure DevOps delivery.
+            article.experience-row
+              time(datetime='2021-09') Sep 2021 – Jul 2024
+              div
+                h3 Senior .NET Developer
+                  span · Blueteq Limited
+                p Modular services and SQL Server development for systems handling sensitive NHS data, including integrations and release automation.
+          a.text-link(href='resume.html') View experience and education
+            i.bi.bi-arrow-right(aria-hidden='true')
 
-    // ===== FOOTER =====
+      section.section-block.section-tint.py-5
+        .container.px-4.px-lg-5
+          .education-strip
+            div
+              p.eyebrow Education
+              h2 Data science, grounded in software engineering
+            div.education-item
+              span 2021 · Distinction
+              strong MSc, Data Science and Analytics
+              small University of Hertfordshire
+            div.education-item
+              span 2013 · First Class
+              strong BE, Computer Science and Engineering
+              small University of Mumbai
+
+      section.contact-band.py-5
+        .container.px-4.px-lg-5
+          .contact-panel
+            div
+              p.eyebrow Let's connect
+              h2 Have a meaningful problem to solve?
+              p.mb-0 I’m interested in thoughtful teams and software that makes complex work clearer.
+            a.btn.btn-light.btn-lg(href='contact.html') Get in touch
+              i.bi.bi-arrow-up-right(aria-hidden='true')
+
     include includes/footer.pug
-
     include includes/scripts.pug

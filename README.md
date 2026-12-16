@@ -1,41 +1,24 @@
-# Personal Portfolio – Pankaj Yadav
+# Pankaj Yadav — Portfolio
 
-## Features
+Personal portfolio for Pankaj Yadav, AI and full-stack software engineer. Profile details are based on the supplied CV and LinkedIn profile.
 
-- Responsive portfolio with Home, Resume, Projects, and Contact pages
-- Pug templates and Sass styles, compiled with the included Node scripts
-- Optional Formspree contact form integration
-
-## Getting started
-
-Install dependencies and build the site:
+## Local development
 
 ```bash
-npm install
+npm ci
+npm start
+```
+
+The production files are generated in `dist/`:
+
+```bash
 npm run build
 ```
 
-The generated site is written to `dist/`. Run `npm start` to build and start a
-local development server with live reload.
+## Contact form
 
-## Contact form setup
+The contact form uses Formspree. Set `FORMSPREE_ID` in the environment or configure the same repository secret for the GitHub Pages workflow. If no ID is available, the contact page offers a direct email link instead of a non-working form.
 
-Create a form at [Formspree](https://formspree.io/) and build with its form ID:
+## Deployment
 
-```bash
-FORMSPREE_ID=your-form-id npm run build
-```
-
-Set `FORMSPREE_ID` before running `npm start` as well. If it is not set, the
-contact page shows a setup message instead of a form that cannot submit.
-
-## Available scripts
-
-| Script | Description |
-| --- | --- |
-| `npm run build` | Compiles templates, styles, scripts, and assets into `dist/` |
-| `npm run build:pug` | Compiles Pug templates |
-| `npm run build:scss` | Compiles Sass styles |
-| `npm run build:assets` | Copies static assets into `dist/` |
-| `npm run clean` | Removes generated output |
-| `npm start` | Builds the site and starts the development server |
+GitHub Pages serves the static site from the repository root on `main`. The Pug and Sass source remains in `src/`; after changing it, run `npm run build` and copy the generated HTML, CSS, JavaScript, and assets from `dist/` to the repository root before publishing.

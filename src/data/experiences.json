@@ -1,17 +1,28 @@
 [
   {
+    "date": "Nov 2025 – Oct 2026",
+    "role": "Developer",
+    "company": "Hillebrand Gori, a DHL company",
+    "location": "Netherlands",
+    "desc": [
+      "Delivered SQL Server enhancements across logistics, freight-forwarding, transportation, finance, customs compliance, and reporting modules.",
+      "Designed and optimised T-SQL stored procedures, functions, views, triggers, and SQL Agent jobs for high-volume processing.",
+      "Developed automated customs and trade-compliance validations, including vessel and voyage data, routing, EORI compliance, importer references, containers, and address quality.",
+      "Enhanced financial and invoice-processing workflows through accounting validations, VAT logic, automated calculations, and Credit Note Approval workflows using Power Automate.",
+      "Enhanced Qlik Sense reporting and KPI datasets, investigated production incidents, and implemented audit trails, CDC, change tracking, history, and queue frameworks for BizTalk integration modernisation."
+    ]
+  },
+  {
     "date": "Jan 2025 – Aug 2025",
-    "role": "Software Developer",
+    "role": "Full Stack Developer",
     "company": "Checkpoint Systems",
     "location": "Netherlands",
     "desc": [
-      "Engineered backend services with .NET, implementing scalable APIs and messaging workflows.",
-      "Designed seamless Angular user journeys, improving usability and engagement.",
-      "Built high-performance data tables using AG Grid with virtual scrolling & advanced filtering.",
-      "Developed responsive UI components with Kendo UI for Angular.",
-      "Integrated RabbitMQ and SignalR for real-time communication.",
-      "Containerized .NET APIs using Docker, published to Azure Container Registry (ACR).",
-      "Automated build, test, and deployment via Azure DevOps pipelines."
+      "Developed backend services with C#, .NET, and ASP.NET Web API, exposing secure REST APIs in a distributed architecture.",
+      "Built Angular workflows and data-intensive interfaces with AG Grid, including filtering, virtual scrolling, and large-dataset handling.",
+      "Implemented event-driven and real-time communication between services using RabbitMQ and SignalR.",
+      "Containerised .NET services with Docker and published images to Azure Container Registry.",
+      "Automated build, testing, and deployment workflows using Azure DevOps CI/CD pipelines."
     ]
   },
   {
@@ -20,12 +31,11 @@
     "company": "Blueteq Limited",
     "location": "United Kingdom",
     "desc": [
-      "Designed and developed backend services with C# and .NET Core for NHS systems.",
-      "Integrated third-party systems with RESTful APIs for interoperability.",
-      "Designed and optimized SQL Server databases for performance & reliability.",
-      "Implemented microservices architecture for modular, maintainable systems.",
-      "Automated CI/CD pipelines with Azure DevOps and Azure cloud services.",
-      "Worked in Agile teams to deliver secure, efficient healthcare solutions."
+      "Designed and developed modular backend services with .NET Core, ASP.NET, and MVC Web API for systems handling sensitive NHS data.",
+      "Built and optimised SQL Server databases with a focus on performance, data integrity, and scalability.",
+      "Integrated third-party systems through REST APIs and implemented authentication flows using OpenID Connect.",
+      "Developed reporting and visualisation interfaces using DevExpress components.",
+      "Applied microservices architecture and automated testing and release deployments through Azure DevOps CI/CD pipelines."
     ]
   },
   {
@@ -34,10 +44,8 @@
     "company": "Kelkoo Group",
     "location": "United Kingdom",
     "desc": [
-      "Developed web applications using ASP.NET Core & MVC.",
-      "Built RESTful APIs to connect frontend and backend.",
-      "Implemented responsive UIs with Razor Pages and JavaScript.",
-      "Automated data extraction using Python."
+      "Developed web applications and REST APIs using ASP.NET Core and MVC, with Razor Pages and JavaScript front ends.",
+      "Automated data extraction using Python to reduce manual effort."
     ]
   },
   {
@@ -46,9 +54,7 @@
     "company": "SugarBox",
     "location": "India",
     "desc": [
-      "Built backend services with ASP.NET Core ensuring performance & security.",
-      "Optimized database schema and queries with Entity Framework.",
-      "Applied MVC and Dependency Injection patterns."
+      "Developed ASP.NET Core backend services and worked on Entity Framework queries and database performance optimisation."
     ]
   },
   {
@@ -57,11 +63,7 @@
     "company": "Celusion Technologies",
     "location": "India",
     "desc": [
-      "Full SDLC participation for insurance mobile applications.",
-      "Implemented responsive UI components (Fragments, ViewPager, Popups).",
-      "Integrated Google Maps API for real-time geolocation.",
-      "Built offline functionality with SQLite DB.",
-      "Enabled social login & streamlined networking with third-party libraries."
+      "Developed an Android application for Future Generali Life Insurance, including Google Maps integration and offline SQLite synchronisation."
     ]
   },
   {
@@ -70,10 +72,7 @@
     "company": "Mobicule Technologies",
     "location": "India",
     "desc": [
-      "Developed Spring MVC-based web applications.",
-      "Designed REST & SOAP services with XML parsing.",
-      "Implemented Hibernate ORM with Spring for persistence.",
-      "Secured apps with Spring Security + LDAP integration."
+      "Developed Java and Spring web applications and REST/SOAP integrations, using Hibernate and Spring Security with LDAP."
     ]
   },
   {
@@ -82,9 +81,7 @@
     "company": "CWIDE Softech",
     "location": "India",
     "desc": [
-      "Implemented Android lifecycle components (Activity, Service, BroadcastReceiver).",
-      "Developed modules, debugging & defect resolution.",
-      "Supported system integration and maintenance."
+      "Contributed to Android application development, debugging, defect resolution, integration, and maintenance."
     ]
   }
 ]

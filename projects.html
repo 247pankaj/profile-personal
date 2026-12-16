@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Selected AI and software engineering projects by Pankaj Yadav, including document RAG, supply-chain workflows, and logistics software." />
+        <meta name="author" content="Pankaj Yadav" />
+        <title>Selected Projects | Pankaj Yadav</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Custom Google font-->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
+        <!-- Bootstrap icons-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+        <nav class="navbar navbar-expand-lg site-nav" aria-label="Main navigation">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="index.html" aria-label="Pankaj Yadav home">
+                    <span class="brand-mark">PY</span>
+                    <span>Pankaj Yadav</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="projects.html" aria-current="page">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="resume.html">Experience</a></li>
+                        <li class="nav-item ms-lg-2"><a class="nav-contact" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <main class="flex-grow-1">
+            <header class="page-hero">
+                <div class="container px-4 px-lg-5">
+                    <p class="eyebrow">Selected work</p>
+                    <h1>Projects built around real problems</h1>
+                    <p class="lead mb-0">A mix of applied generative AI, product engineering, and academic work, based on the projects in my CV and LinkedIn profile.</p>
+                </div>
+            </header>
+            <section class="py-5">
+                <div class="container px-4 px-lg-5">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <article class="project-card project-page-card h-100">
+                                <div class="project-icon icon-blue"><i class="bi bi-file-earmark-check" aria-hidden="true"></i></div>
+                                <p class="project-kicker">AI · Supply chain</p>
+                                <h2>SupplyChain AI</h2>
+                                <p>An application for supply-chain document processing and invoice-to-purchase-order reconciliation.</p>
+                                <ul class="project-points">
+                                    <li>Ingests PDF and Excel files and extracts structured invoice details.</li>
+                                    <li>Combines deterministic reconciliation with RAG-based, source-backed question answering.</li>
+                                    <li>Built with Python, FastAPI, PostgreSQL, pgvector, and Gemini.</li>
+                                </ul>
+                            </article>
+                        </div>
+                        <div class="col-lg-6">
+                            <article class="project-card project-page-card h-100">
+                                <div class="project-icon icon-violet"><i class="bi bi-search" aria-hidden="true"></i></div>
+                                <p class="project-kicker">AI · Real estate</p>
+                                <h2>EstateRAG Assistant</h2>
+                                <p>A modular assistant for retrieving, summarising, querying, and comparing real-estate documents.</p>
+                                <ul class="project-points">
+                                    <li>FastAPI services for PDF extraction and document workflows.</li>
+                                    <li>LLM-powered analysis with LangChain, Groq, and Gemini.</li>
+                                    <li>Analysis and comparison modules are separated and covered by unit tests.</li>
+                                </ul>
+                            </article>
+                        </div>
+                        <div class="col-lg-6">
+                            <article class="project-card project-page-card h-100">
+                                <div class="project-icon icon-teal"><i class="bi bi-cart" aria-hidden="true"></i></div>
+                                <p class="project-kicker">AI · Product discovery</p>
+                                <h2>CartPilot</h2>
+                                <p>A generative AI product-search assistant backed by a product catalogue ingestion pipeline.</p>
+                                <ul class="project-points">
+                                    <li>Scrapes, transforms, and ingests catalogue data into Astra DB.</li>
+                                    <li>Uses document embeddings and vector similarity search for natural-language product queries.</li>
+                                    <li>Built with Python, LangChain, Astra DB, and Beautiful Soup.</li>
+                                </ul>
+                            </article>
+                        </div>
+                        <div class="col-lg-6">
+                            <article class="project-card project-page-card h-100">
+                                <div class="project-icon icon-orange"><i class="bi bi-truck" aria-hidden="true"></i></div>
+                                <p class="project-kicker">Product engineering · Logistics</p>
+                                <h2>Transport Management System</h2>
+                                <p>A freight-forwarding platform covering shipment booking, cargo and container allocation, route planning, milestones, and document handling.</p>
+                                <ul class="project-points">
+                                    <li>Supports multimodal transport workflows and real-time visibility for teams and customers.</li>
+                                    <li>Centralises shipment data and automates operational processes.</li>
+                                    <li>Project associated with Hillebrand Gori, a DHL company.</li>
+                                </ul>
+                            </article>
+                        </div>
+                        <div class="col-lg-6">
+                            <article class="project-card project-page-card h-100">
+                                <div class="project-icon icon-violet"><i class="bi bi-upc-scan" aria-hidden="true"></i></div>
+                                <p class="project-kicker">Full stack · B2B commerce</p>
+                                <h2>CheckNet United</h2>
+                                <p>A B2B e-commerce portal for retailers ordering custom RFID tags.</p>
+                                <ul class="project-points">
+                                    <li>Angular and .NET 9 platform with CSV and Excel order imports.</li>
+                                    <li>RabbitMQ processing, SignalR status updates, cart workflows, and sales-order generation.</li>
+                                    <li>PostgreSQL, OpenIddict, Docker, and Azure delivery pipelines.</li>
+                                </ul>
+                            </article>
+                        </div>
+                        <div class="col-lg-6">
+                            <article class="project-card project-page-card h-100">
+                                <div class="project-icon icon-blue"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></div>
+                                <p class="project-kicker">Academic project · Data science</p>
+                                <h2>Cryptocurrency time-series prediction</h2>
+                                <p>MSc project exploring cryptocurrency price forecasting with recurrent neural networks on historical time-series data.</p>
+                                <ul class="project-points">
+                                    <li>Implemented LSTM and GRU models for time-series forecasting.</li>
+                                    <li>
+                                        GitHub project:
+                                        <a href="https://github.com/247pankaj/rnn-crypto-price-prediction" target="_blank" rel="noopener noreferrer">rnn-crypto-price-prediction</a>
+                                        .
+                                    </li>
+                                </ul>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="contact-band py-5">
+                <div class="container px-4 px-lg-5">
+                    <div class="contact-panel">
+                        <div>
+                            <p class="eyebrow">Let's connect</p>
+                            <h2>Interested in the work?</h2>
+                            <p class="mb-0">I’m happy to talk about the systems, tools, and trade-offs behind these projects.</p>
+                        </div>
+                        <a class="btn btn-light btn-lg" href="contact.html">Get in touch</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer mt-auto">
+            <div class="container px-4 px-lg-5 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+                <p class="mb-0">© 2026 Pankaj Yadav</p>
+                <p class="mb-0">Built around real work, clear thinking, and useful software.</p>
+            </div>
+        </footer>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+    </body>
+</html>
