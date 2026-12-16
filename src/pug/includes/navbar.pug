@@ -1,7 +1,7 @@
 // Navbar
 nav.navbar.navbar-expand-lg.navbar-light.bg-white.shadow-sm.py-3
   .container.px-5
-    a.navbar-brand.fw-bold.text-primary(href='index.html') Home
+    a.navbar-brand.fw-bold.text-primary(href='index.html', aria-label='Pankaj Yadav home') Pankaj Yadav
     button.navbar-toggler(
       type='button',
       data-bs-toggle='collapse',
@@ -14,8 +14,8 @@ nav.navbar.navbar-expand-lg.navbar-light.bg-white.shadow-sm.py-3
     #navbarNav.collapse.navbar-collapse
       ul.navbar-nav.ms-auto.mb-2.mb-lg-0
         li.nav-item
-          a.nav-link.fw-semibold.text-dark(href='resume.html') Resume
+          a.nav-link.fw-semibold(href='resume.html', class={ active: currentPage === 'resume' }, aria-current=currentPage === 'resume' ? 'page' : null) Resume
         li.nav-item
-          a.nav-link.fw-semibold.text-dark(href='projects.html') Projects
+          a.nav-link.fw-semibold(href='projects.html', class={ active: currentPage === 'projects' }, aria-current=currentPage === 'projects' ? 'page' : null) Projects
         li.nav-item
-          a.nav-link.fw-semibold.text-dark.active(href='contact.html') Contact
+          a.nav-link.fw-semibold(href='contact.html', class={ active: currentPage === 'contact' }, aria-current=currentPage === 'contact' ? 'page' : null) Contact

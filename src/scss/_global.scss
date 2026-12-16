@@ -5,3 +5,26 @@ body,
 html {
     height: 100%;
 }
+
+html { scroll-behavior: smooth; }
+body { color: #25283d; line-height: 1.65; }
+a { text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid rgba($primary, 0.55); outline-offset: 3px; }
+
+.navbar {
+    .navbar-brand { letter-spacing: -0.03em; }
+    .nav-link {
+        border-radius: 0.6rem;
+        margin-left: 0.25rem;
+        padding: 0.55rem 0.85rem !important;
+        transition: color 160ms ease, background-color 160ms ease;
+        &:hover, &.active { background: rgba($primary, 0.08); color: $primary !important; }
+    }
+}
+
+.card { transition: transform 180ms ease, box-shadow 180ms ease; &:hover { transform: translateY(-2px); } }
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+}

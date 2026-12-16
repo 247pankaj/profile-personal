@@ -12,6 +12,7 @@ html(lang='en')
   body.d-flex.flex-column.h-100.bg-light
     main.flex-shrink-0
       // Navigation
+      - var currentPage = 'resume'
       include includes/navbar.pug
 
       // Page Header
@@ -19,7 +20,7 @@ html(lang='en')
         .text-center.mb-5
           h1.display-4.fw-bold.text-gradient Resume
           p.text-muted.lead.mb-4 A blend of software engineering, AI/ML, and cloud expertise.
-          a.btn.btn-primary.btn-lg.shadow(href='assets/Pankaj_Yadav_CV.pdf', target='_blank')
+          a.btn.btn-primary.btn-lg.shadow(href='assets/Pankaj_Yadav_CV.pdf', target='_blank', rel='noopener noreferrer')
             i.bi.bi-download.me-2
             | Download PDF
 

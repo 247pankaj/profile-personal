@@ -1,71 +1,41 @@
 # Personal Portfolio – Pankaj Yadav
 
-## ✨ Key Features
+## Features
 
-- Clean, modern design built on Bootstrap 5  
-- Responsive across all devices  
-- 4 pages: Home, Resume, Projects, Contact  
-- Working contact form via [Formspree](https://formspree.io/f/xxxxxxxx)  
-- Pug templating for easier HTML management  
-- Sass for custom styling  
+- Responsive portfolio with Home, Resume, Projects, and Contact pages
+- Pug templates and Sass styles, compiled with the included Node scripts
+- Optional Formspree contact form integration
 
-## 🚀 Getting Started
+## Getting started
 
-### Installation
-
-Clone this repo or download it manually:
+Install dependencies and build the site:
 
 ```bash
-git clone https://github.com/247pankaj/profile-personal.git
-cd profile-personal
 npm install
-
-Development
-To start a development server with live reload:
-
-```bash
-npm start
-
-To build the project for production:
-
-```bash
 npm run build
-Available Scripts
-Script	Description
-npm run build	Builds the project into /dist
-npm run build:pug	Compiles Pug templates to HTML
-npm run build:scss	Compiles SCSS files to CSS
-npm run build:assets	Copies static assets to /dist/assets
-npm run clean	Removes the dist directory
-npm start	Starts development server with live reload
+```
 
-You must have Node.js and npm installed to use this workflow.
+The generated site is written to `dist/`. Run `npm start` to build and start a
+local development server with live reload.
 
-✉️ Contact Form Setup (Formspree)
-This template uses Formspree for contact form submissions.
+## Contact form setup
 
-The form action is already set to:
-
-```arduino
-https://formspree.io/f/xxxxxxxx
-To use your own Formspree endpoint:
-
-Create a new form at Formspree.io
-
-Replace the action URL in src/pug/contact.pug with your custom form endpoint.
-
-Rebuild the project using:
+Create a form at [Formspree](https://formspree.io/) and build with its form ID:
 
 ```bash
-npm run build
-🐞 Issues or Suggestions?
-Please open an issue or reach out directly with feedback or ideas.
+FORMSPREE_ID=your-form-id npm run build
+```
 
-👨‍💻 Maintainer
-Pankaj Yadav
-🌐 Portfolio
-💼 Freelance & Contract Opportunities Welcome
+Set `FORMSPREE_ID` before running `npm start` as well. If it is not set, the
+contact page shows a setup message instead of a form that cannot submit.
 
+## Available scripts
 
-
----
+| Script | Description |
+| --- | --- |
+| `npm run build` | Compiles templates, styles, scripts, and assets into `dist/` |
+| `npm run build:pug` | Compiles Pug templates |
+| `npm run build:scss` | Compiles Sass styles |
+| `npm run build:assets` | Copies static assets into `dist/` |
+| `npm run clean` | Removes generated output |
+| `npm start` | Builds the site and starts the development server |

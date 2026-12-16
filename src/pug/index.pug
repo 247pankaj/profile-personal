@@ -16,6 +16,7 @@ html(lang='en')
     main.flex-shrink-0
 
       // ===== NAVIGATION =====
+      - var currentPage = 'home'
       include includes/navbar.pug
 
       // ===== HEADER =====
@@ -63,11 +64,11 @@ html(lang='en')
                   | My expertise includes AI integrations, data-driven solutions, and end-to-end cloud deployments.
                 // Social Links
                 .d-flex.justify-content-center.fs-2.gap-4
-                  a.text-gradient(href="https://x.com/247pankaj", target="_blank") 
+                  a.text-gradient(href="https://x.com/247pankaj", target="_blank", rel="noopener noreferrer", aria-label='Pankaj on X') 
                     i.bi.bi-twitter
-                  a.text-gradient(href="https://www.linkedin.com/in/pankaj247/", target="_blank") 
+                  a.text-gradient(href="https://www.linkedin.com/in/pankaj247/", target="_blank", rel="noopener noreferrer", aria-label='Pankaj on LinkedIn') 
                     i.bi.bi-linkedin
-                  a.text-gradient(href="https://github.com/247pankaj", target="_blank") 
+                  a.text-gradient(href="https://github.com/247pankaj", target="_blank", rel="noopener noreferrer", aria-label='Pankaj on GitHub') 
                     i.bi.bi-github
 
     // ===== FOOTER =====
